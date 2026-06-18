@@ -1,0 +1,23 @@
+namespace: modellib
+
+pack:
+  format: 46
+  description: "ModelLib generated resource pack"
+  output-directory: exports
+
+defaults:
+  material: PAPER
+  item-display-transform: FIXED
+  billboard: FIXED
+  translation: [0.0, 0.0, 0.0]
+  scale: [1.0, 1.0, 1.0]
+  rotation: [0.0, 0.0, 0.0]
+  view-range: 32.0
+  display-width: 1.0
+  display-height: 1.0
+  shadow-radius: 0.0
+  shadow-strength: 0.0
+  persistent: true
+  gravity: false
+  hand-animation-on-swap: false
+

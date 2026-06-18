@@ -1,0 +1,15 @@
+name: ModelLib
+version: ${version}
+main: io.github.lopleec.modellib.ModelLibPlugin
+description: Import Blockbench-style models, export a 1.21.4 resource pack, and spawn item display entities from an API.
+author: lopleec
+api-version: '1.21.4'
+commands:
+  modellib:
+    description: Manage imported models and exported resource packs.
+    usage: /modellib <reload|list|import|export|spawn>
+    permission: modellib.admin
+permissions:
+  modellib.admin:
+    description: Allows importing models, exporting packs, and spawning display entities.
+    default: op
